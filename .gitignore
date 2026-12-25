@@ -1,0 +1,5 @@
+rogue
+*.o
+userdata.dat
+song*.mp3
+.DS_Store
